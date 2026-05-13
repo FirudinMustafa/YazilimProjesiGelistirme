@@ -1,7 +1,7 @@
 # YazilimProjesiGelistirme — Beton Hacmi Hesaplama Algoritması (Prototip)
 
 > **Yazılım Geliştirme Projesi** kapsamında bireysel görev çıktısı.
-> Yazar: **Firudin Mustafayev** · firudinmustafayev00@gmail.com
+> **Firudin Mustafayev**
 
 Bu repo; bir endüstriyel zemin / döşeme projesinde dökülecek **beton hacmini hesaplayan saf TypeScript algoritmasının prototipini** ve algoritmayı sergileyen küçük bir **Next.js 15 demo arayüzünü** içerir.
 
